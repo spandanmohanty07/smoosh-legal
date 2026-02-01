@@ -5,10 +5,10 @@ title: Privacy Policy
 Privacy Policy
 Last updated: 2026-01-10
 
-Spenny ("we", "us", "our") respects your privacy. This Privacy Policy explains what data we collect, how we use it, and your choices.
+Smoosh ("we", "us", "our") respects your privacy. This Privacy Policy explains what data we collect, how we use it, and your choices.
 
 Controller
-Spenny is operated by Spandan Mohanty, Aachen, Germany.
+Smoosh is operated by Spandan Mohanty, Aachen, Germany.
 Contact: smoosh.corp@gmail.com
 
 1) Information we collect
@@ -64,7 +64,7 @@ Our providers may process data outside your country. Where required, we rely on 
 We use reasonable technical and organizational measures to protect data, including encryption in transit, access controls, and least-privilege access.
 
 10) Children
-Spenny is not intended for children under the minimum age in your country (typically 13 or 16 in the EEA). We do not knowingly collect data from children.
+Smoosh is not intended for children under the minimum age in your country (typically 13 or 16 in the EEA). We do not knowingly collect data from children.
 
 11) Contact
 For questions or requests, contact: smoosh.corp@gmail.com
